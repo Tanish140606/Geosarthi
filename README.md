@@ -8,6 +8,7 @@ A Streamlit-based, interactive geospatial prototype for exploring simplified flo
 
 - [Project overview](#project-overview)
 - [Features](#features)
+- [Dashboard screenshots](#dashboard-screenshots)
 - [How to run](#how-to-run)
 - [Using the dashboard](#using-the-dashboard)
 - [How the scenario model works](#how-the-scenario-model-works)
@@ -37,6 +38,26 @@ The flood calculation is **rule-based**, not machine learning. It does not train
 - Click-to-select map location, local terrain and flood inspection, shelter reachability, and route estimates.
 - Dark navy and slate dashboard styling with high-contrast teal controls.
 - Caching for terrain, scenario calculations, road analysis, routes, weather responses, and shared backend services to reduce repeated work.
+
+## Dashboard screenshots
+
+These screenshots show the main dashboard and its map, analytics, and shelter views.
+
+### Dashboard overview
+
+![Dashboard overview with scenario controls, statewide impact metrics, selected-location details, and the map tabs](../../images/WhatsApp%20Image%202026-12-12%20at%204.09.43%20PM.jpeg)
+
+### Flood map
+
+| Satellite basemap | Topographic basemap |
+| --- | --- |
+| ![Flood map over satellite imagery, showing the inundation layer and shelter markers](../../images/WhatsApp%20Image%202026-12-12%20at%204.10.56%20PM.jpeg) | ![Flood map over a topographic basemap, showing the inundation layer and shelter markers](../../images/WhatsApp%20Image%202026-12-12%20at%204.11.33%20PM.jpeg) |
+
+### Analytics and shelter directory
+
+| Impact analytics | Shelter directory |
+| --- | --- |
+| ![Impact analytics with road safety, shelter reachability, and rainfall sensitivity charts](../../images/WhatsApp%20Image%202026-12-12%20at%204.13.28%20PM.jpeg) | ![Shelter directory with search, reachability filters, and route details](../../images/WhatsApp%20Image%202026-12-12%20at%204.14.46%20PM.jpeg) |
 
 ## How to run
 
