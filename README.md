@@ -2,6 +2,10 @@
 > We’ve included a `Dockerfile` in this repository to make deployment on a suitable host easier.
 > Please review it when choosing where to run the application.
 
+**Docker Command:**
+
+`docker run --rm -p 8501:8501 kpmax03/geosarthy:1.0`
+
 # Assam Flood Scenario Simulator and Evacuation Planner
 
 A Streamlit-based, interactive geospatial prototype for exploring simplified flood scenarios across Assam, India. The dashboard combines a resampled elevation model, configured river paths, weather inputs, OpenStreetMap road geometry, and a list of designated shelters. It estimates flood exposure for a selected scenario, assesses potentially affected roads and shelters, and displays road-network routes to reachable shelters.
