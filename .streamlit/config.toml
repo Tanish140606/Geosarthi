@@ -1,0 +1,127 @@
+# Dual-mode hydrological & disaster-operations theme for Assam Flood Simulator
+# Supports native Light/Dark toggle in Streamlit Settings
+
+[theme]
+font = "'Inter':https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+headingFont = "'Inter':https://fonts.googleapis.com/css2?family=Inter:wght@600;700&display=swap"
+codeFont = "'JetBrains Mono':https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&display=swap"
+baseFontSize = 14
+baseFontWeight = 400
+codeFontSize = "13px"
+headingFontSizes = ["28px", "20px", "16px", "15px", "14px", "12px"]
+headingFontWeights = [700, 650, 600, 600, 500, 500]
+metricValueFontSize = "1.75rem"
+metricValueFontWeight = 650
+baseRadius = "0.65rem"
+buttonRadius = "0.5rem"
+showWidgetBorder = true
+showSidebarBorder = true
+linkUnderline = false
+paddingTop = "1rem"
+paddingBottom = "2.5rem"
+
+[theme.sidebar]
+paddingTop = "0.75rem"
+paddingBottom = "1.5rem"
+
+[theme.light]
+primaryColor = "#0F766E"
+backgroundColor = "#F8FAFC"
+secondaryBackgroundColor = "#EDF2F7"
+codeBackgroundColor = "#EDF2F7"
+textColor = "#0F172A"
+linkColor = "#0F766E"
+borderColor = "#CBD5E1"
+codeTextColor = "#334155"
+greenColor = "#059669"
+redColor = "#DC2626"
+yellowColor = "#D97706"
+orangeColor = "#EA580C"
+blueColor = "#0284C7"
+violetColor = "#7C3AED"
+grayColor = "#64748B"
+chartCategoricalColors = [
+    "#0F766E",
+    "#0284C7",
+    "#D97706",
+    "#DC2626",
+    "#7C3AED",
+    "#059669",
+    "#64748B",
+    "#EA580C",
+]
+chartSequentialColors = [
+    "#F0FDFA",
+    "#CCFBF1",
+    "#99F6E4",
+    "#5EEAD4",
+    "#2DD4BF",
+    "#14B8A6",
+    "#0D9488",
+    "#0F766E",
+    "#115E59",
+    "#134E4A",
+]
+dataframeBorderColor = "#CBD5E1"
+dataframeHeaderBackgroundColor = "#E2E8F0"
+dataframeHeaderTextColor = "#0F172A"
+
+[theme.dark]
+primaryColor = "#0F766E"
+backgroundColor = "#0B1520"
+secondaryBackgroundColor = "#132232"
+codeBackgroundColor = "#132232"
+textColor = "#E6EFF5"
+linkColor = "#2DD4BF"
+borderColor = "#243B4D"
+codeTextColor = "#CBD5E1"
+greenColor = "#34D399"
+redColor = "#F87171"
+yellowColor = "#FBBF24"
+orangeColor = "#FB923C"
+blueColor = "#38BDF8"
+violetColor = "#A78BFA"
+grayColor = "#94A3B8"
+chartCategoricalColors = [
+    "#2DD4BF",
+    "#38BDF8",
+    "#FBBF24",
+    "#F87171",
+    "#A78BFA",
+    "#34D399",
+    "#94A3B8",
+    "#FB923C",
+]
+chartSequentialColors = [
+    "#134E4A",
+    "#115E59",
+    "#0F766E",
+    "#0D9488",
+    "#14B8A6",
+    "#2DD4BF",
+    "#5EEAD4",
+    "#99F6E4",
+    "#CCFBF1",
+    "#F0FDFA",
+]
+dataframeBorderColor = "#243B4D"
+dataframeHeaderBackgroundColor = "#162A3D"
+dataframeHeaderTextColor = "#E6EFF5"
+
+[theme.light.sidebar]
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#F1F5F9"
+codeBackgroundColor = "#E2E8F0"
+textColor = "#0F172A"
+borderColor = "#CBD5E1"
+primaryColor = "#0F766E"
+linkColor = "#0F766E"
+
+[theme.dark.sidebar]
+backgroundColor = "#09111A"
+secondaryBackgroundColor = "#132232"
+codeBackgroundColor = "#132232"
+textColor = "#E6EFF5"
+borderColor = "#243B4D"
+primaryColor = "#0F766E"
+linkColor = "#2DD4BF"
