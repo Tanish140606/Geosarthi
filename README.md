@@ -2,7 +2,6 @@
 
 A Streamlit-based, interactive geospatial prototype for exploring simplified flood scenarios across Assam, India. The dashboard combines a resampled elevation model, configured river paths, weather inputs, OpenStreetMap road geometry, and a list of designated shelters. It estimates flood exposure for a selected scenario, assesses potentially affected roads and shelters, and displays road-network routes to reachable shelters.
 
-> **Important:** This is an educational decision-support prototype. Its flood depths and routes are generated from simplified rules and mapped data. They are not official forecasts, observed water levels, verified road conditions, or emergency-service instructions. Do not use the app to make real emergency decisions. Follow local authorities and emergency services.
 
 ## Contents
 
