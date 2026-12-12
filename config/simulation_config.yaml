@@ -1,0 +1,58 @@
+project:
+  name: "Interactive Flood Scenario Simulator & Safe Evacuation Route Planner"
+  region: "Assam, India"
+  default_center:
+    lat: 26.05
+    lon: 92.85
+    zoom: 7
+  bounding_box:
+    min_lat: 24.115
+    max_lat: 27.995
+    min_lon: 89.675
+    max_lon: 96.04
+
+weather_api:
+  provider: "Open-Meteo"
+  base_url: "https://api.open-meteo.com/v1/forecast"
+  timeout_seconds: 10
+  fallback:
+    temperature: 28.0
+    precipitation: 45.0
+    relative_humidity: 78.0
+    wind_speed: 12.0
+    wind_direction: 180.0
+
+simulation_coefficients:
+  # Primary flood driving weights (normalized 0.0 - 1.0)
+  rainfall_weight: 0.55
+  elevation_weight: 0.30
+  humidity_weight: 0.08
+  temperature_weight: 0.04
+  wind_weight: 0.03
+  
+  # Environmental scaling
+  base_absorption_rate_mm: 30.0    # soil absorption threshold before runoff starts
+  max_simulated_water_depth_m: 3.5  # maximum depth ceiling for severe deluge
+
+risk_thresholds:
+  low_max: 0.20        # 0 - 20%
+  moderate_max: 0.50   # 20 - 50%
+  high_max: 0.75       # 50 - 75%
+  severe_min: 0.75     # 75 - 100%
+
+road_safety_thresholds:
+  safe_max_depth_m: 0.15     # < 15 cm: Safe for standard vehicles
+  risky_max_depth_m: 0.40    # 15 cm - 40 cm: Caution / high clearance vehicles only
+  blocked_min_depth_m: 0.40  # > 40 cm: Blocked / impassable
+
+routing_criteria:
+  blocked_penalty_cost: 999999
+  risky_road_multiplier: 3.5
+  safe_road_multiplier: 1.0
+  average_speed_kmh: 30.0
+
+paths:
+  dem_raster: "data/processed/assam_statewide_dem.tif"
+  shelters_csv: "data/raw/shelters/assam_shelters.csv"
+  shelters_geojson: "data/raw/shelters/assam_shelters.geojson"
+  roads_cache: "data/processed/assam_osm_roads.geojson.gz"
