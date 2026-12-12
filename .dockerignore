@@ -1,0 +1,24 @@
+.venv/
+**/.venv/
+venv/
+**/venv/
+__pycache__/
+**/__pycache__/
+.pytest_cache/
+.git/
+tests/
+backend.zip
+scratch_bench.py
+desktop.ini
+
+# Raw inputs used only when rebuilding the Assam assets
+data/raw/assam_osm.pbf
+data/raw/assam_boundary.geojson
+data/raw/terrain/
+data/raw/copernicus_tile_list.txt
+data/raw/shelters/assam_shelters.geojson
+
+# Road exports not read by the running app
+data/processed/assam_road_graph.pkl
+data/processed/assam_osm_roads_full.geojson.gz
+data/processed/assam_all_districts_roads.geojson
