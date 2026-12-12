@@ -20,7 +20,6 @@ A Streamlit-based, interactive geospatial prototype for exploring simplified flo
 - [Configuration](#configuration)
 - [Project structure](#project-structure)
 - [Tests](#tests)
-- [Limitations](#limitations)
 - [Data sources and attribution](#data-sources-and-attribution)
 - [Troubleshooting](#troubleshooting)
 
@@ -334,18 +333,6 @@ Another process may already be using it. Stop that process or start the app on a
 
 The first run loads a large road dataset and prepares shared backend services. If the road file is GeoJSON rather than the binary segment cache, the app may parse it and write `assam_osm_segments.pkl` for later starts. Rebuilding the geospatial assets is not part of normal dashboard startup.
 
-## Limitations
-
-- **No machine learning:** the model does not train on historical floods or make learned predictions.
-- **No rainfall history:** the sliders provide one scenario amount. Previous hours or days of rainfall, soil saturation, infiltration, drainage, and retained surface water are not modeled.
-- **No hydrodynamics:** the app does not solve a calibrated river-flow or floodplain model. It uses fixed reference river levels and configured river centerlines rather than measured river stages.
-- **Uniform scenario inputs:** rainfall, temperature, humidity, and wind values are applied statewide, not varied using local gauges or gridded weather observations.
-- **Approximate spatial resolution:** the 160 × 220 statewide grid is intended for broad scenario comparison, not parcel-level, street-level, or engineering depth assessment. Bilinear resampling smooths the source elevation data.
-- **Simplified area estimates:** affected cell counts are converted using an approximate rectangular grid-cell area.
-- **Road representation:** OSM completeness varies. Road depths are sampled at a small number of points per segment and adjusted using assumed embankment allowances.
-- **Shelter status:** shelter locations and capacities are project data; operating status and capacity are not verified in real time.
-- **Route assumptions:** no traffic, current closures, vehicle restrictions, or verified bridge/ferry operations are included. Estimated speed is configured, not observed.
-- **External services:** Open-Meteo and Esri basemap tiles require network access. Weather has a fallback, but basemap tiles may not load offline.
 
 ## Data sources and attribution
 
