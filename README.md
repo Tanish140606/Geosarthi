@@ -8,6 +8,7 @@ A Streamlit-based, interactive geospatial prototype for exploring simplified flo
 
 - [Project overview](#project-overview)
 - [Features](#features)
+- [Dashboard screenshots](#dashboard-screenshots)
 - [How to run](#how-to-run)
 - [Using the dashboard](#using-the-dashboard)
 - [How the scenario model works](#how-the-scenario-model-works)
@@ -37,6 +38,36 @@ The flood calculation is **rule-based**, not machine learning. It does not train
 - Click-to-select map location, local terrain and flood inspection, shelter reachability, and route estimates.
 - Dark navy and slate dashboard styling with high-contrast teal controls.
 - Caching for terrain, scenario calculations, road analysis, routes, weather responses, and shared backend services to reduce repeated work.
+
+## Dashboard screenshots
+
+These screenshots show the main dashboard and its map, analytics, and shelter views.
+
+### Dashboard overview
+
+![Dashboard overview](https://raw.githubusercontent.com/Tanish140606/Geosarthi/main/images/WhatsApp%20Image%202026-12-12%20at%204.09.43%20PM.jpeg)
+
+### Flood map
+
+| Satellite basemap | Topographic basemap |
+| --- | --- |
+| ![Flood map over satellite imagery, showing the inundation layer and shelter markers](https://raw.githubusercontent.com/Tanish140606/Geosarthi/main/images/Screenshot%202026-12-12%20173014.png) | ![Flood map over a topographic basemap, showing the inundation layer and shelter markers](https://raw.githubusercontent.com/Tanish140606/Geosarthi/main/images/Screenshot%202026-12-12%20173024.png) |
+
+### Analytics and shelter directory
+
+| Impact analytics | Shelter directory |
+| --- | --- |
+| ![Impact analytics with road safety, shelter reachability, and rainfall sensitivity charts](https://raw.githubusercontent.com/Tanish140606/Geosarthi/main/images/WhatsApp%20Image%202026-12-12%20at%204.13.28%20PM.jpeg) | ![Shelter directory with search, reachability filters, and route details](https://raw.githubusercontent.com/Tanish140606/Geosarthi/main/images/WhatsApp%20Image%202026-12-12%20at%204.14.46%20PM.jpeg) |
+
+### Additional dashboard views
+
+![Additional dashboard view](https://raw.githubusercontent.com/Tanish140606/Geosarthi/main/images/773a57a5-9d20-4c27-b422-13308312e1bb.jpg)
+
+![Additional dashboard view](https://raw.githubusercontent.com/Tanish140606/Geosarthi/main/images/Screenshot%202026-12-12%20173014.png)
+
+![Additional dashboard view](https://raw.githubusercontent.com/Tanish140606/Geosarthi/main/images/WhatsApp%20Image%202026-12-12%20at%205.37.33%20PM.jpeg)
+
+![Additional dashboard view](https://raw.githubusercontent.com/Tanish140606/Geosarthi/main/images/WhatsApp%20Image%202026-12-12%20at%205.39.07%20PM.jpeg)
 
 ## How to run
 
