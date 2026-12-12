@@ -1,0 +1,1 @@
+# Evacuation shelters management subpackage
