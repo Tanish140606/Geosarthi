@@ -1,0 +1,76 @@
+id,name,district,category,latitude,longitude,capacity,elevation_est_m,contact_number
+SHELTER_01,Guwahati Indoor Stadium & Sports Complex,Kamrup Metropolitan,Stadium,26.1833,91.7583,2500,58,0361-2234001
+SHELTER_02,Cotton University Relief Center,Kamrup Metropolitan,College,26.1885,91.7505,1200,54,0361-2234002
+SHELTER_03,Khanapara Veterinary College Elevated Ground,Kamrup Metropolitan,Higher Ground Center,26.1264,91.8155,3000,72,0361-2234003
+SHELTER_04,Jalukbari Higher Secondary School,Kamrup Metropolitan,School,26.1550,91.6620,800,56,0361-2234004
+SHELTER_05,Sarousajai Sports Complex (High Ground),Kamrup Metropolitan,Stadium,26.1132,91.7480,4500,68,0361-2234007
+SHELTER_06,IIT Guwahati North Bank Relief Campus,Kamrup Rural,Institutional Center,26.1925,91.6916,2000,65,0361-2234006
+SHELTER_07,Amingaon District Sports Stadium,Kamrup Rural,Stadium,26.1850,91.6750,2200,62,0361-2234017
+SHELTER_08,Rangia Higher Secondary School,Kamrup Rural,School,26.4710,91.6280,1100,58,0361-2234018
+SHELTER_09,Hajo High School Relief Camp,Kamrup Rural,School,26.2480,91.5280,900,55,0361-2234019
+SHELTER_10,Nalbari Gurdon High School Camp,Nalbari,School,26.4450,91.4420,1000,56,0362-2201001
+SHELTER_11,Nalbari College Relief Shelter,Nalbari,College,26.4520,91.4480,1300,57,0362-2201002
+SHELTER_12,Barpeta Town High Ground Relief Camp,Barpeta,Community Hall,26.3210,91.0080,1300,52,0366-2901001
+SHELTER_13,Barpeta Govt Higher Secondary School,Barpeta,School,26.3260,91.0120,850,51,0366-2901002
+SHELTER_14,Howly High School Relief Center,Barpeta,School,26.4280,90.9680,950,53,0366-2901003
+SHELTER_15,Pathsala Bajali College Camp,Bajali,College,26.4950,91.1780,1400,54,0366-2901004
+SHELTER_16,Bongaigaon HS School Community Shelter,Bongaigaon,School,26.4780,90.5630,1200,59,0366-3001001
+SHELTER_17,Bongaigaon District Stadium Camp,Bongaigaon,Stadium,26.4820,90.5680,2200,60,0366-3001002
+SHELTER_18,Kokrajhar Higher Secondary School,Kokrajhar,School,26.4020,90.2720,1100,62,0366-2401001
+SHELTER_19,Kokrajhar Government College Ground,Kokrajhar,College,26.4080,90.2780,1600,63,0366-2401002
+SHELTER_20,Kajalgaon District Sports Ground,Chirang,Stadium,26.5180,90.5020,1500,64,0366-2401003
+SHELTER_21,Mushalpur Higher Secondary School,Baksa,School,26.5820,91.3850,950,66,0362-2301001
+SHELTER_22,Tamulpur Model Hospital Relief Camp,Tamulpur,Institutional Center,26.6350,91.5720,1200,72,0362-2301002
+SHELTER_23,Goalpara Public Field & Indoor Hall,Goalpara,Community Hall,26.1780,90.6270,1400,48,0366-2801001
+SHELTER_24,Goalpara College Relief Campus,Goalpara,College,26.1820,90.6350,1200,50,0366-2801002
+SHELTER_25,Dhubri Govt Girls HS School Camp,Dhubri,School,26.0220,89.9820,950,38,0366-2311001
+SHELTER_26,Bholanath College Relief Center (Dhubri),Dhubri,College,26.0280,89.9880,1500,40,0366-2311002
+SHELTER_27,Gauripur High School Camp,Dhubri,School,26.0850,89.9720,1000,41,0366-2311003
+SHELTER_28,Hatsingimari Relief Camp,South Salmara,Higher Ground Center,25.6850,89.8820,1200,42,0366-2311004
+SHELTER_29,Mangaldai Town Club & Field,Darrang,Community Hall,26.4380,92.0320,1600,58,0371-2301001
+SHELTER_30,Mangaldai College Campus,Darrang,College,26.4450,92.0380,1200,59,0371-2301002
+SHELTER_31,Udalguri Higher Secondary School,Udalguri,School,26.7450,92.0950,1100,85,0371-2301003
+SHELTER_32,Tezpur Collegiate High School,Sonitpur,School,26.6338,92.7926,900,58,0371-2221001
+SHELTER_33,Tezpur Polo Field High Ground Camp,Sonitpur,Higher Ground Center,26.6265,92.8010,2200,59,0371-2221002
+SHELTER_34,Tezpur University Indoor Sports Complex,Sonitpur,University,26.7010,92.8300,2500,68,0371-2221004
+SHELTER_35,Biswanath Chariali HS School,Biswanath,School,26.7320,93.1550,1100,74,0371-2221005
+SHELTER_36,Biswanath College Ground,Biswanath,College,26.7380,93.1620,1400,75,0371-2221006
+SHELTER_37,Morigaon District Stadium Relief Center,Morigaon,Stadium,26.2550,92.3410,1700,58,0367-2701001
+SHELTER_38,Morigaon Higher Secondary School,Morigaon,School,26.2580,92.3450,900,57,0367-2701002
+SHELTER_39,Nagaon Nehru Stadium Camp,Nagaon,Stadium,26.3480,92.6840,2100,64,0367-2601001
+SHELTER_40,Nowgong College Auditorium,Nagaon,College,26.3510,92.6880,1400,65,0367-2601003
+SHELTER_41,Kaliabor College Relief Center,Nagaon,College,26.5420,92.9850,1300,68,0367-2601004
+SHELTER_42,Hojai Stadium Emergency Shelter,Hojai,Stadium,26.0020,92.8650,1800,78,0367-2501001
+SHELTER_43,Lanka High School Relief Ground,Hojai,School,25.9250,92.9550,1000,82,0367-2501002
+SHELTER_44,Diphu Government College Campus,Karbi Anglong,College,25.8450,93.4320,2000,185,0367-2401001
+SHELTER_45,Hamren Community Hall,West Karbi Anglong,Community Hall,25.8620,92.5450,950,220,0367-2401002
+SHELTER_46,Haflong District Stadium,Dima Hasao,Stadium,25.1720,93.0250,1500,510,0367-2401003
+SHELTER_47,Golaghat District Stadium,Golaghat,Stadium,26.5180,93.9720,2000,96,0377-2341001
+SHELTER_48,Debraj Roy College (Golaghat),Golaghat,College,26.5120,93.9780,1200,97,0377-2341002
+SHELTER_49,Bokakhat High School Ground (Kaziranga Gateway),Golaghat,School,26.6350,93.5920,1200,82,0377-2401001
+SHELTER_50,Jorhat Stadium Relief Center,Jorhat,Stadium,26.7554,94.2167,2000,92,0376-2301001
+SHELTER_51,Jorhat Engineering College Campus,Jorhat,College,26.7431,94.2492,1600,95,0376-2301002
+SHELTER_52,Assam Agricultural University Grounds,Jorhat,University,26.7220,94.1950,3000,96,0376-2301004
+SHELTER_53,Garmur High Ground Relief Center,Majuli,Higher Ground Center,26.9620,94.2250,1600,85,0376-2301005
+SHELTER_54,Kamalabari Flood Relief Shelter,Majuli,Community Hall,26.9350,94.1850,1200,84,0376-2301006
+SHELTER_55,Sivasagar Boarding Field Relief Camp,Sivasagar,Community Hall,26.9850,94.6320,1800,95,0377-2221001
+SHELTER_56,Sibasagar College Campus (Joysagar),Sivasagar,College,26.9620,94.6150,1500,98,0377-2221002
+SHELTER_57,Sonari Higher Secondary School,Charaideo,School,27.0250,94.9450,1100,102,0377-2221003
+SHELTER_58,North Lakhimpur Govt Boys HS School,Lakhimpur,School,27.2350,94.1050,1100,102,0375-2221001
+SHELTER_59,Lakhimpur Commerce College,Lakhimpur,College,27.2410,94.1120,1400,103,0375-2221002
+SHELTER_60,Dhemaji District Stadium Relief Center,Dhemaji,Stadium,27.4820,94.5820,1700,104,0375-2341001
+SHELTER_61,Dhemaji College Campus,Dhemaji,College,27.4880,94.5750,1200,105,0375-2341002
+SHELTER_62,Jonai Higher Secondary School,Dhemaji,School,27.8350,95.2150,1000,112,0375-2341003
+SHELTER_63,Dibrugarh Chowkidingee Field Camp,Dibrugarh,Higher Ground Center,27.4812,94.9125,2800,108,0373-2401001
+SHELTER_64,Dibrugarh University Indoor Stadium,Dibrugarh,Stadium,27.4520,94.8980,1900,107,0373-2401002
+SHELTER_65,Assam Medical College Grounds (Dibrugarh),Dibrugarh,Institutional Center,27.4650,94.9280,2200,109,0373-2401003
+SHELTER_66,Tinsukia District Sports Complex,Tinsukia,Stadium,27.5020,95.3620,2400,118,0374-2331001
+SHELTER_67,Tinsukia College Relief Shelter,Tinsukia,College,27.4950,95.3550,1300,117,0374-2331002
+SHELTER_68,Digboi Jubilee Field Camp,Tinsukia,Higher Ground Center,27.3850,95.6250,1500,145,0374-2331003
+SHELTER_69,Silchar DSA Stadium Emergency Camp,Cachar,Stadium,24.8260,92.7975,2500,35,0384-2501001
+SHELTER_70,Silchar Government Boys HS School,Cachar,School,24.8315,92.8012,850,34,0384-2501002
+SHELTER_71,Assam University Campus Relief Center,Cachar,University,24.6850,92.7510,3500,55,0384-2501003
+SHELTER_72,Karimganj District Sports Stadium,Karimganj,Stadium,24.8650,92.3550,2000,32,0384-2601001
+SHELTER_73,Karimganj College Relief Shelter,Karimganj,College,24.8720,92.3620,1300,33,0384-2601002
+SHELTER_74,Hailakandi District Indoor Stadium,Hailakandi,Stadium,24.6850,92.5650,1700,36,0384-2701001
+SHELTER_75,S.S. College Camp (Hailakandi),Hailakandi,College,24.6920,92.5720,1200,37,0384-2701002

@@ -1,0 +1,1430 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "SHELTER_01",
+        "name": "Guwahati Indoor Stadium & Sports Complex",
+        "district": "Kamrup Metropolitan",
+        "category": "Stadium",
+        "capacity": 2500,
+        "elevation_est_m": 58.0,
+        "contact_number": "0361-2234001"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          91.7583,
+          26.1833
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "SHELTER_02",
+        "name": "Cotton University Relief Center",
+        "district": "Kamrup Metropolitan",
+        "category": "College",
+        "capacity": 1200,
+        "elevation_est_m": 54.0,
+        "contact_number": "0361-2234002"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          91.7505,
+          26.1885
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "SHELTER_03",
+        "name": "Khanapara Veterinary College Elevated Ground",
+        "district": "Kamrup Metropolitan",
+        "category": "Higher Ground Center",
+        "capacity": 3000,
+        "elevation_est_m": 72.0,
+        "contact_number": "0361-2234003"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          91.8155,
+          26.1264
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "SHELTER_04",
+        "name": "Jalukbari Higher Secondary School",
+        "district": "Kamrup Metropolitan",
+        "category": "School",
+        "capacity": 800,
+        "elevation_est_m": 56.0,
+        "contact_number": "0361-2234004"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          91.662,
+          26.155
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "SHELTER_05",
+        "name": "Sarousajai Sports Complex (High Ground)",
+        "district": "Kamrup Metropolitan",
+        "category": "Stadium",
+        "capacity": 4500,
+        "elevation_est_m": 68.0,
+        "contact_number": "0361-2234007"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          91.748,
+          26.1132
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "SHELTER_06",
+        "name": "IIT Guwahati North Bank Relief Campus",
+        "district": "Kamrup Rural",
+        "category": "Institutional Center",
+        "capacity": 2000,
+        "elevation_est_m": 65.0,
+        "contact_number": "0361-2234006"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          91.6916,
+          26.1925
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "SHELTER_07",
+        "name": "Amingaon District Sports Stadium",
+        "district": "Kamrup Rural",
+        "category": "Stadium",
+        "capacity": 2200,
+        "elevation_est_m": 62.0,
+        "contact_number": "0361-2234017"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          91.675,
+          26.185
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "SHELTER_08",
+        "name": "Rangia Higher Secondary School",
+        "district": "Kamrup Rural",
+        "category": "School",
+        "capacity": 1100,
+        "elevation_est_m": 58.0,
+        "contact_number": "0361-2234018"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          91.628,
+          26.471
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "SHELTER_09",
+        "name": "Hajo High School Relief Camp",
+        "district": "Kamrup Rural",
+        "category": "School",
+        "capacity": 900,
+        "elevation_est_m": 55.0,
+        "contact_number": "0361-2234019"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          91.528,
+          26.248
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "SHELTER_10",
+        "name": "Nalbari Gurdon High School Camp",
+        "district": "Nalbari",
+        "category": "School",
+        "capacity": 1000,
+        "elevation_est_m": 56.0,
+        "contact_number": "0362-2201001"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          91.442,
+          26.445
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "SHELTER_11",
+        "name": "Nalbari College Relief Shelter",
+        "district": "Nalbari",
+        "category": "College",
+        "capacity": 1300,
+        "elevation_est_m": 57.0,
+        "contact_number": "0362-2201002"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          91.448,
+          26.452
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "SHELTER_12",
+        "name": "Barpeta Town High Ground Relief Camp",
+        "district": "Barpeta",
+        "category": "Community Hall",
+        "capacity": 1300,
+        "elevation_est_m": 52.0,
+        "contact_number": "0366-2901001"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          91.008,
+          26.321
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "SHELTER_13",
+        "name": "Barpeta Govt Higher Secondary School",
+        "district": "Barpeta",
+        "category": "School",
+        "capacity": 850,
+        "elevation_est_m": 51.0,
+        "contact_number": "0366-2901002"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          91.012,
+          26.326
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "SHELTER_14",
+        "name": "Howly High School Relief Center",
+        "district": "Barpeta",
+        "category": "School",
+        "capacity": 950,
+        "elevation_est_m": 53.0,
+        "contact_number": "0366-2901003"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          90.968,
+          26.428
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "SHELTER_15",
+        "name": "Pathsala Bajali College Camp",
+        "district": "Bajali",
+        "category": "College",
+        "capacity": 1400,
+        "elevation_est_m": 54.0,
+        "contact_number": "0366-2901004"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          91.178,
+          26.495
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "SHELTER_16",
+        "name": "Bongaigaon HS School Community Shelter",
+        "district": "Bongaigaon",
+        "category": "School",
+        "capacity": 1200,
+        "elevation_est_m": 59.0,
+        "contact_number": "0366-3001001"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          90.563,
+          26.478
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "SHELTER_17",
+        "name": "Bongaigaon District Stadium Camp",
+        "district": "Bongaigaon",
+        "category": "Stadium",
+        "capacity": 2200,
+        "elevation_est_m": 60.0,
+        "contact_number": "0366-3001002"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          90.568,
+          26.482
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "SHELTER_18",
+        "name": "Kokrajhar Higher Secondary School",
+        "district": "Kokrajhar",
+        "category": "School",
+        "capacity": 1100,
+        "elevation_est_m": 62.0,
+        "contact_number": "0366-2401001"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          90.272,
+          26.402
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "SHELTER_19",
+        "name": "Kokrajhar Government College Ground",
+        "district": "Kokrajhar",
+        "category": "College",
+        "capacity": 1600,
+        "elevation_est_m": 63.0,
+        "contact_number": "0366-2401002"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          90.278,
+          26.408
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "SHELTER_20",
+        "name": "Kajalgaon District Sports Ground",
+        "district": "Chirang",
+        "category": "Stadium",
+        "capacity": 1500,
+        "elevation_est_m": 64.0,
+        "contact_number": "0366-2401003"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          90.502,
+          26.518
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "SHELTER_21",
+        "name": "Mushalpur Higher Secondary School",
+        "district": "Baksa",
+        "category": "School",
+        "capacity": 950,
+        "elevation_est_m": 66.0,
+        "contact_number": "0362-2301001"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          91.385,
+          26.582
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "SHELTER_22",
+        "name": "Tamulpur Model Hospital Relief Camp",
+        "district": "Tamulpur",
+        "category": "Institutional Center",
+        "capacity": 1200,
+        "elevation_est_m": 72.0,
+        "contact_number": "0362-2301002"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          91.572,
+          26.635
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "SHELTER_23",
+        "name": "Goalpara Public Field & Indoor Hall",
+        "district": "Goalpara",
+        "category": "Community Hall",
+        "capacity": 1400,
+        "elevation_est_m": 48.0,
+        "contact_number": "0366-2801001"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          90.627,
+          26.178
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "SHELTER_24",
+        "name": "Goalpara College Relief Campus",
+        "district": "Goalpara",
+        "category": "College",
+        "capacity": 1200,
+        "elevation_est_m": 50.0,
+        "contact_number": "0366-2801002"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          90.635,
+          26.182
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "SHELTER_25",
+        "name": "Dhubri Govt Girls HS School Camp",
+        "district": "Dhubri",
+        "category": "School",
+        "capacity": 950,
+        "elevation_est_m": 38.0,
+        "contact_number": "0366-2311001"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          89.982,
+          26.022
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "SHELTER_26",
+        "name": "Bholanath College Relief Center (Dhubri)",
+        "district": "Dhubri",
+        "category": "College",
+        "capacity": 1500,
+        "elevation_est_m": 40.0,
+        "contact_number": "0366-2311002"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          89.988,
+          26.028
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "SHELTER_27",
+        "name": "Gauripur High School Camp",
+        "district": "Dhubri",
+        "category": "School",
+        "capacity": 1000,
+        "elevation_est_m": 41.0,
+        "contact_number": "0366-2311003"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          89.972,
+          26.085
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "SHELTER_28",
+        "name": "Hatsingimari Relief Camp",
+        "district": "South Salmara",
+        "category": "Higher Ground Center",
+        "capacity": 1200,
+        "elevation_est_m": 42.0,
+        "contact_number": "0366-2311004"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          89.882,
+          25.685
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "SHELTER_29",
+        "name": "Mangaldai Town Club & Field",
+        "district": "Darrang",
+        "category": "Community Hall",
+        "capacity": 1600,
+        "elevation_est_m": 58.0,
+        "contact_number": "0371-2301001"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.032,
+          26.438
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "SHELTER_30",
+        "name": "Mangaldai College Campus",
+        "district": "Darrang",
+        "category": "College",
+        "capacity": 1200,
+        "elevation_est_m": 59.0,
+        "contact_number": "0371-2301002"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.038,
+          26.445
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "SHELTER_31",
+        "name": "Udalguri Higher Secondary School",
+        "district": "Udalguri",
+        "category": "School",
+        "capacity": 1100,
+        "elevation_est_m": 85.0,
+        "contact_number": "0371-2301003"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.095,
+          26.745
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "SHELTER_32",
+        "name": "Tezpur Collegiate High School",
+        "district": "Sonitpur",
+        "category": "School",
+        "capacity": 900,
+        "elevation_est_m": 58.0,
+        "contact_number": "0371-2221001"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.7926,
+          26.6338
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "SHELTER_33",
+        "name": "Tezpur Polo Field High Ground Camp",
+        "district": "Sonitpur",
+        "category": "Higher Ground Center",
+        "capacity": 2200,
+        "elevation_est_m": 59.0,
+        "contact_number": "0371-2221002"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.801,
+          26.6265
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "SHELTER_34",
+        "name": "Tezpur University Indoor Sports Complex",
+        "district": "Sonitpur",
+        "category": "University",
+        "capacity": 2500,
+        "elevation_est_m": 68.0,
+        "contact_number": "0371-2221004"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.83,
+          26.701
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "SHELTER_35",
+        "name": "Biswanath Chariali HS School",
+        "district": "Biswanath",
+        "category": "School",
+        "capacity": 1100,
+        "elevation_est_m": 74.0,
+        "contact_number": "0371-2221005"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          93.155,
+          26.732
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "SHELTER_36",
+        "name": "Biswanath College Ground",
+        "district": "Biswanath",
+        "category": "College",
+        "capacity": 1400,
+        "elevation_est_m": 75.0,
+        "contact_number": "0371-2221006"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          93.162,
+          26.738
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "SHELTER_37",
+        "name": "Morigaon District Stadium Relief Center",
+        "district": "Morigaon",
+        "category": "Stadium",
+        "capacity": 1700,
+        "elevation_est_m": 58.0,
+        "contact_number": "0367-2701001"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.341,
+          26.255
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "SHELTER_38",
+        "name": "Morigaon Higher Secondary School",
+        "district": "Morigaon",
+        "category": "School",
+        "capacity": 900,
+        "elevation_est_m": 57.0,
+        "contact_number": "0367-2701002"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.345,
+          26.258
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "SHELTER_39",
+        "name": "Nagaon Nehru Stadium Camp",
+        "district": "Nagaon",
+        "category": "Stadium",
+        "capacity": 2100,
+        "elevation_est_m": 64.0,
+        "contact_number": "0367-2601001"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.684,
+          26.348
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "SHELTER_40",
+        "name": "Nowgong College Auditorium",
+        "district": "Nagaon",
+        "category": "College",
+        "capacity": 1400,
+        "elevation_est_m": 65.0,
+        "contact_number": "0367-2601003"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.688,
+          26.351
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "SHELTER_41",
+        "name": "Kaliabor College Relief Center",
+        "district": "Nagaon",
+        "category": "College",
+        "capacity": 1300,
+        "elevation_est_m": 68.0,
+        "contact_number": "0367-2601004"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.985,
+          26.542
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "SHELTER_42",
+        "name": "Hojai Stadium Emergency Shelter",
+        "district": "Hojai",
+        "category": "Stadium",
+        "capacity": 1800,
+        "elevation_est_m": 78.0,
+        "contact_number": "0367-2501001"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.865,
+          26.002
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "SHELTER_43",
+        "name": "Lanka High School Relief Ground",
+        "district": "Hojai",
+        "category": "School",
+        "capacity": 1000,
+        "elevation_est_m": 82.0,
+        "contact_number": "0367-2501002"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.955,
+          25.925
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "SHELTER_44",
+        "name": "Diphu Government College Campus",
+        "district": "Karbi Anglong",
+        "category": "College",
+        "capacity": 2000,
+        "elevation_est_m": 185.0,
+        "contact_number": "0367-2401001"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          93.432,
+          25.845
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "SHELTER_45",
+        "name": "Hamren Community Hall",
+        "district": "West Karbi Anglong",
+        "category": "Community Hall",
+        "capacity": 950,
+        "elevation_est_m": 220.0,
+        "contact_number": "0367-2401002"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.545,
+          25.862
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "SHELTER_46",
+        "name": "Haflong District Stadium",
+        "district": "Dima Hasao",
+        "category": "Stadium",
+        "capacity": 1500,
+        "elevation_est_m": 510.0,
+        "contact_number": "0367-2401003"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          93.025,
+          25.172
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "SHELTER_47",
+        "name": "Golaghat District Stadium",
+        "district": "Golaghat",
+        "category": "Stadium",
+        "capacity": 2000,
+        "elevation_est_m": 96.0,
+        "contact_number": "0377-2341001"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          93.972,
+          26.518
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "SHELTER_48",
+        "name": "Debraj Roy College (Golaghat)",
+        "district": "Golaghat",
+        "category": "College",
+        "capacity": 1200,
+        "elevation_est_m": 97.0,
+        "contact_number": "0377-2341002"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          93.978,
+          26.512
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "SHELTER_49",
+        "name": "Bokakhat High School Ground (Kaziranga Gateway)",
+        "district": "Golaghat",
+        "category": "School",
+        "capacity": 1200,
+        "elevation_est_m": 82.0,
+        "contact_number": "0377-2401001"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          93.592,
+          26.635
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "SHELTER_50",
+        "name": "Jorhat Stadium Relief Center",
+        "district": "Jorhat",
+        "category": "Stadium",
+        "capacity": 2000,
+        "elevation_est_m": 92.0,
+        "contact_number": "0376-2301001"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          94.2167,
+          26.7554
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "SHELTER_51",
+        "name": "Jorhat Engineering College Campus",
+        "district": "Jorhat",
+        "category": "College",
+        "capacity": 1600,
+        "elevation_est_m": 95.0,
+        "contact_number": "0376-2301002"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          94.2492,
+          26.7431
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "SHELTER_52",
+        "name": "Assam Agricultural University Grounds",
+        "district": "Jorhat",
+        "category": "University",
+        "capacity": 3000,
+        "elevation_est_m": 96.0,
+        "contact_number": "0376-2301004"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          94.195,
+          26.722
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "SHELTER_53",
+        "name": "Garmur High Ground Relief Center",
+        "district": "Majuli",
+        "category": "Higher Ground Center",
+        "capacity": 1600,
+        "elevation_est_m": 85.0,
+        "contact_number": "0376-2301005"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          94.225,
+          26.962
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "SHELTER_54",
+        "name": "Kamalabari Flood Relief Shelter",
+        "district": "Majuli",
+        "category": "Community Hall",
+        "capacity": 1200,
+        "elevation_est_m": 84.0,
+        "contact_number": "0376-2301006"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          94.185,
+          26.935
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "SHELTER_55",
+        "name": "Sivasagar Boarding Field Relief Camp",
+        "district": "Sivasagar",
+        "category": "Community Hall",
+        "capacity": 1800,
+        "elevation_est_m": 95.0,
+        "contact_number": "0377-2221001"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          94.632,
+          26.985
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "SHELTER_56",
+        "name": "Sibasagar College Campus (Joysagar)",
+        "district": "Sivasagar",
+        "category": "College",
+        "capacity": 1500,
+        "elevation_est_m": 98.0,
+        "contact_number": "0377-2221002"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          94.615,
+          26.962
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "SHELTER_57",
+        "name": "Sonari Higher Secondary School",
+        "district": "Charaideo",
+        "category": "School",
+        "capacity": 1100,
+        "elevation_est_m": 102.0,
+        "contact_number": "0377-2221003"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          94.945,
+          27.025
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "SHELTER_58",
+        "name": "North Lakhimpur Govt Boys HS School",
+        "district": "Lakhimpur",
+        "category": "School",
+        "capacity": 1100,
+        "elevation_est_m": 102.0,
+        "contact_number": "0375-2221001"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          94.105,
+          27.235
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "SHELTER_59",
+        "name": "Lakhimpur Commerce College",
+        "district": "Lakhimpur",
+        "category": "College",
+        "capacity": 1400,
+        "elevation_est_m": 103.0,
+        "contact_number": "0375-2221002"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          94.112,
+          27.241
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "SHELTER_60",
+        "name": "Dhemaji District Stadium Relief Center",
+        "district": "Dhemaji",
+        "category": "Stadium",
+        "capacity": 1700,
+        "elevation_est_m": 104.0,
+        "contact_number": "0375-2341001"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          94.582,
+          27.482
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "SHELTER_61",
+        "name": "Dhemaji College Campus",
+        "district": "Dhemaji",
+        "category": "College",
+        "capacity": 1200,
+        "elevation_est_m": 105.0,
+        "contact_number": "0375-2341002"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          94.575,
+          27.488
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "SHELTER_62",
+        "name": "Jonai Higher Secondary School",
+        "district": "Dhemaji",
+        "category": "School",
+        "capacity": 1000,
+        "elevation_est_m": 112.0,
+        "contact_number": "0375-2341003"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          95.215,
+          27.835
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "SHELTER_63",
+        "name": "Dibrugarh Chowkidingee Field Camp",
+        "district": "Dibrugarh",
+        "category": "Higher Ground Center",
+        "capacity": 2800,
+        "elevation_est_m": 108.0,
+        "contact_number": "0373-2401001"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          94.9125,
+          27.4812
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "SHELTER_64",
+        "name": "Dibrugarh University Indoor Stadium",
+        "district": "Dibrugarh",
+        "category": "Stadium",
+        "capacity": 1900,
+        "elevation_est_m": 107.0,
+        "contact_number": "0373-2401002"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          94.898,
+          27.452
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "SHELTER_65",
+        "name": "Assam Medical College Grounds (Dibrugarh)",
+        "district": "Dibrugarh",
+        "category": "Institutional Center",
+        "capacity": 2200,
+        "elevation_est_m": 109.0,
+        "contact_number": "0373-2401003"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          94.928,
+          27.465
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "SHELTER_66",
+        "name": "Tinsukia District Sports Complex",
+        "district": "Tinsukia",
+        "category": "Stadium",
+        "capacity": 2400,
+        "elevation_est_m": 118.0,
+        "contact_number": "0374-2331001"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          95.362,
+          27.502
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "SHELTER_67",
+        "name": "Tinsukia College Relief Shelter",
+        "district": "Tinsukia",
+        "category": "College",
+        "capacity": 1300,
+        "elevation_est_m": 117.0,
+        "contact_number": "0374-2331002"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          95.355,
+          27.495
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "SHELTER_68",
+        "name": "Digboi Jubilee Field Camp",
+        "district": "Tinsukia",
+        "category": "Higher Ground Center",
+        "capacity": 1500,
+        "elevation_est_m": 145.0,
+        "contact_number": "0374-2331003"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          95.625,
+          27.385
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "SHELTER_69",
+        "name": "Silchar DSA Stadium Emergency Camp",
+        "district": "Cachar",
+        "category": "Stadium",
+        "capacity": 2500,
+        "elevation_est_m": 35.0,
+        "contact_number": "0384-2501001"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.7975,
+          24.826
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "SHELTER_70",
+        "name": "Silchar Government Boys HS School",
+        "district": "Cachar",
+        "category": "School",
+        "capacity": 850,
+        "elevation_est_m": 34.0,
+        "contact_number": "0384-2501002"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.8012,
+          24.8315
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "SHELTER_71",
+        "name": "Assam University Campus Relief Center",
+        "district": "Cachar",
+        "category": "University",
+        "capacity": 3500,
+        "elevation_est_m": 55.0,
+        "contact_number": "0384-2501003"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.751,
+          24.685
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "SHELTER_72",
+        "name": "Karimganj District Sports Stadium",
+        "district": "Karimganj",
+        "category": "Stadium",
+        "capacity": 2000,
+        "elevation_est_m": 32.0,
+        "contact_number": "0384-2601001"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.355,
+          24.865
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "SHELTER_73",
+        "name": "Karimganj College Relief Shelter",
+        "district": "Karimganj",
+        "category": "College",
+        "capacity": 1300,
+        "elevation_est_m": 33.0,
+        "contact_number": "0384-2601002"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.362,
+          24.872
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "SHELTER_74",
+        "name": "Hailakandi District Indoor Stadium",
+        "district": "Hailakandi",
+        "category": "Stadium",
+        "capacity": 1700,
+        "elevation_est_m": 36.0,
+        "contact_number": "0384-2701001"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.565,
+          24.685
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "SHELTER_75",
+        "name": "S.S. College Camp (Hailakandi)",
+        "district": "Hailakandi",
+        "category": "College",
+        "capacity": 1200,
+        "elevation_est_m": 37.0,
+        "contact_number": "0384-2701002"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.572,
+          24.692
+        ]
+      }
+    }
+  ]
+}
