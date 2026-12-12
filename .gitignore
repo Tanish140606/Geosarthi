@@ -1,0 +1,36 @@
+# Python & Virtual Environments
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+
+# Secrets & Environment Variables
+.env
+.env.*
+*.pem
+*.key
+.streamlit/secrets.toml
+
+# IDE & OS Files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Local Scratch & Archives
+backend.zip
+scratch_bench.py
+
+# Generated Binary Caches (>100 MB) & Redundant Intermediates
+data/processed/*.pkl
+data/processed/assam_osm_roads_full.geojson.gz
+data/processed/assam_all_districts_roads.geojson
+
+# Raw Offline Source Data (inputs for scripts/build_geospatial_assets.py)
+data/raw/assam_osm.pbf
+data/raw/copernicus_tile_list.txt
+data/raw/terrain/
